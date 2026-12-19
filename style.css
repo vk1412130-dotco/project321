@@ -117,6 +117,7 @@ body{
 .hero-image{
     width: 100%;
     max-width: 520px;
+    align-items: center;
 }
 .image-caption{
     margin-top: 10px;
