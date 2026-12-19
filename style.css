@@ -7,7 +7,7 @@
 }
 body{
     font-family: 'Courier New', Courier, monospace;
-    background-color: #e0cbe5
+    background-color: white;
     ;
     color: #333;
     line-height: 1.6;
@@ -18,7 +18,7 @@ body{
     justify-content: space-between;
     align-items: center;
     padding: 12px  5%;
-    background-color: #e0cbe5;
+    background-color: white;
     border-bottom: 1px solid transparent;
     position: sticky;
     top: 0;
@@ -27,7 +27,7 @@ body{
 
 } 
 .header.scrolled{
-    background-color: #e0cbe5;
+    background-color: white;
     box-shadow: 0 3px 10px rgba(0,0,0, 0.15);
     border-bottom: #ddd;
 }
@@ -126,7 +126,7 @@ body{
 .test-sec{
     text-align: center;
     padding: 40px ,5%;
-    background-color:#e0cbe5;
+    background-color:white;
 
 }
 .test-heading{
