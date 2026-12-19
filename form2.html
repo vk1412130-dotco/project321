@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="form.css">
       <style>
         *{
             margin: 0;
@@ -87,11 +88,25 @@
             margin-top: 15px;
             color: #333;
             font-size: 15px;
+            font-size: bold;
+        }
+        p1{
+            margin-top: 15px;
+            color: #333;
+            font-size: 15px;
+            font-size: bold;
+        }
+        p2{
+            margin-top: 19px;
+            color: #333;
+            font-size: 15px;
+            font-size: bold;
         }
         a{
             color: blue;
             font-weight: bold;
             text-decoration: none;
+            margin-top: 10px;
         }
         a:hover{
             text-decoration: underline;
@@ -119,12 +134,14 @@
         <br><br>
           <input type="checkbox">
           <label >Remeber me</label>
-          <p>Select Gender</p>
+        <section class="gender-section gender-options label gender-options ">
+          <p1>Select Gender</p1>
           <input type="radio" id="male" name="gender" value="male">
           <label >Male</label>
           <input type="radio" id="Female" name="gender" value="Female">
           <label >Female</label>
-          <br><br>
+          </section>
+          
           <label for="">Select role</label>
           <select name="" id="">
             <option value="">---Select role---</option>
@@ -136,9 +153,9 @@
           
 
     </form>
-    <p>
+    <p2>
         Have account? <a href="login.html" target="_blank">Login Here</a>
-    </p>
+    </p2>
     </div>
     
 </body>
