@@ -1,0 +1,164 @@
+*{
+ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #e0cbe5
+    ;
+    color: #333;
+    line-height: 1.6;
+}
+/* header */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px  5%;
+    background-color: #e0cbe5;
+    border-bottom: 1px solid transparent;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background 0.3 ease,  box-shadow 0.3 ease , border 0.3 ease ;
+
+} 
+.header.scrolled{
+    background-color: #e0cbe5;
+    box-shadow: 0 3px 10px rgba(0,0,0, 0.15);
+    border-bottom: #ddd;
+}
+.logocontainer{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+
+
+
+
+.logo-text{
+    font: 1.3rem;
+    font-weight: bold;
+
+}
+/* nav bar */
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+
+}
+.nav-link{
+    text-decoration: none;
+    font-size: 1rem;
+    color: #333;
+    transition: 0.3s;
+
+
+}
+.nav-link:hover{
+    color: rgb(199, 222, 225);
+}
+.login-btn{
+    padding: 7px 16px;
+    background-color: rgb(91, 235, 91) ;
+    color: white;
+    border-radius: 10px;
+    transition: 0.3s;
+
+
+}
+.login-btn:hover{
+    background-color: rgba(4, 167, 4, 0.777);
+}
+/* hero section */
+.container.hero{
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+
+}
+.hero-text{
+    flex: 1;
+    min width: 280px;
+}
+.hero-title{
+    font-size: 2.6rem;
+    margin: 50px;
+
+}
+.section-title{
+    margin-top: 20px;
+    margin-bottom:8px;
+    color:#0077ff;
+
+}
+.secpra{
+    margin-bottom: 15px;
+}
+.hero-image-box{
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+    border-radius: 10px;
+
+}
+.hero-image{
+    width: 100%;
+    max-width: 520px;
+}
+.image-caption{
+    margin-top: 10px;
+    color: #555;
+}
+/* card section (grides) */
+.test-sec{
+    text-align: center;
+    padding: 40px ,5%;
+    background-color:#e0cbe5;
+
+}
+.test-heading{
+    font-size: 2rem;
+    margin-bottom: 20px;
+
+}
+.test-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+
+}
+.test-card{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow:0 4px 12px rgba(0, 0,0, 0.4) ;
+    transition: 0.3s ease;
+    margin: 50px;
+    
+
+}
+.test-card:hover{
+    transform: translate(-5px);
+
+}
+/* footer */
+.footer{
+    color: #3f3d3b;
+    text-align:  center;
+    padding: 5px;
+    margin-top: 5px;
+}
+/* responsibe part */

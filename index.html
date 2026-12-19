@@ -5,22 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <!-- header! -->
-    <header>
-        <div>
+    <header class="header scrolled" id="header">
+        <div class="logocontainer" >
             <img src="Screenshot 2026-12-18 141130.png" alt="logo" height="40" width="40">
 
-            <span>VIKOTAKU</span>
+            <span class="logo-text">VIKOTAKU</span>
 
         </div>
-        <nav align="right">
-            <a href="http://www.youtube.com/@vikotakueditz" target="blank">About</a> |
-            <a href="https://www.whatsapp.com/channel/0029VbBs2D6CBtxM3WR8K425" target="blank">Contact</a> |
-            <a href="#html.com" target="blank">Media</a> |
-            <a href="login.html" target="blank">Login</a>
+        <nav class="navbar">
+            <a href="http://www.youtube.com/@vikotakueditz" target="blank" class="nav-link">About</a> |
+            <a href="https://www.whatsapp.com/channel/0029VbBs2D6CBtxM3WR8K425" target="blank" class="nav-link">Contact</a> |
+            <a href="#html.com" target="blank" class="nav-link">Media</a> |
+            <a href="login.html" target="blank" class="nav-link login-btn ">Login</a>
         </nav>
 
 
@@ -29,40 +30,96 @@
     <!--  hero section -->
 
 
-    <section>
-        <table width="100%" cellpadding="10">
-            <tr>
+    <section class="container hero">
+        <div class="hero-text"> 
+            
                 <!-- left part -->
-                 <td width=50% align="top">
-                <h1>Welcome to Our Website </h1>
-                <p>We are glad you are here! Our website is designed to bring you helpful information, reliable
+                
+                <h1 class="hero-text">Welcome to Our Website </h1>
+                <p class="secpra" >We are glad you are here! Our website is designed to bring you helpful information, reliable
                     solutions, and a smooth experience—all in one place. Whether you are here to explore, learn, or
                     connect with us, we aim to make your visit worthwhile.</p>
-                <h3>Our Mission</h3>
-                <p>Our mission is to deliver quality, simplicity, and real value in everything we do. We focus on
+                <h3 class="section-title">Our Mission</h3>
+                <p class="secpra">Our mission is to deliver quality, simplicity, and real value in everything we do. We focus on
                     understanding what people truly need and creating practical solutions that make everyday life</p>
-                    <p>We’re on a mission to turn ideas into meaningful experiences. By combining creativity with practical thinking, we strive to build things that inspire, solve real problems, and leave a positive impact.</p>
-                <!-- rightpart -->
-                 </td>
-                <td align="center" align="top" align="right">
-                    <img src="Screenshot 2026-12-18 141252.png" alt="vikotaku">
-                    <h3>FIGURE: VIKOTAKU ANIME EDITING</h3
+                
+                
+                
+                
+                
+                
+                
+                    <p class="secpra">We’re on a mission to turn ideas into meaningful experiences. By combining creativity with practical thinking, we strive to build things that inspire, solve real problems, and leave a positive impact.</p>
+        </div>
+        <div class="hero-image-box hero-image ">
+            <img src="Screenshot 2026-12-18 141252.png" alt="vikotaku">
+            <h3 class="image-caption">FIGURE: VIKOTAKU ANIME EDITING</h3
+        </div>
+                
+                
+         
+    
+    </section> 
+    
+    
+    <br>
+    <!-- testtiomonial cards.. -->
+     <section class="test-sec">
+        <h2 class="test-heading"> What our subcriber says </h2>
+        
+        <div class="test-container">
+            <div class="test-card">
+            <p>
+                THIS IS CHANNEL IS VERY ATTRACTIVE EDITZ
+            </p>
+            <h4>Ashu</h4>
+            </div>
+            <div class="test-card">
+            <p>
+                THIS IS CHANNEL IS VERY COOL EDITZ
+            </p>
+            <h4>Vikram</h4>
+            </div>
+            <div class="test-card">
+            <p>
+                THIS IS CHANNEL IS MOTIVATE US
+            </p>
+            <h4>Anurage</h4>
+            </div>
+            <div class="test-card">
+            <p>
+                THANKS FOR MAKE SUCH TYPE EDITS
+            </p>
+            <h4>Rohan</h4>
+            </div>
+        </div>
 
-
-
-                </td>
-            </tr>
-        </table>
-
-    </section> <br>
+     
+     </section>
     
     <!-- footer -->
-    <footer>
-        <br><br><br><br><br><br>
+    <footer class="footer">
+        
         <hr> 
-        <p align="center">© 2026 VIKOTAKU.com All rights reserved.</p>
+        <p >© 2026 VIKOTAKU.com All rights reserved.</p>
 
     </footer>
+    <script>
+        window.addEventListener("scroll",()=>{
+            if(window.screenY>20)
+            {
+                header.classlist.add("scrolled")
+
+            }
+            else
+            {
+
+                
+                header.classlist.remove("scrolled")
+
+            }
+        })
+    </script>
 
 
 
